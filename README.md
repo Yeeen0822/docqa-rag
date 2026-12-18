@@ -31,10 +31,4 @@ docker compose up --build                 # UI :8501, API :8000
 - Graceful fallback to extractive answers if the LLM is unavailable
 - Retrieval evaluation test in CI
 
-## Ideas to extend (do these, then add them to your resume)
 
-- Swap TF-IDF for embeddings + a vector DB (Chroma or pgvector)
-- Store documents in PostgreSQL and query them with SQL
-- Add a React or TypeScript front end
-- Deploy to Render, Azure Container Apps or Hugging Face Spaces
-- Add Kubernetes manifests
