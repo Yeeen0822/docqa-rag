@@ -1,5 +1,5 @@
 # DocQA RAG
-
+![CI](https://github.com/Yeeen0822/docqa-rag/actions/workflows/ci.yml/badge.svg)
 Ask questions about your own documents. FastAPI backend, Streamlit UI, retrieval-augmented generation, Docker, and GitHub Actions CI.
 
 ## Architecture
